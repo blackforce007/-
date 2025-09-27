@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Force 007 Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="quiz-container">
+        <header>
+            <h1>Black Force 007 Quiz</h1>
+            <div id="timer">সময়: <span id="time">15</span> সেকেন্ড</div>
+            <div id="score">স্কোর: <span id="points">0</span></div>
+        </header>
+
+        <main>
+            <div id="question-container">
+                <div id="question">প্রশ্ন এখানে আসবে</div>
+                <div id="answers"></div>
+            </div>
+            <div id="feedback"></div>
+        </main>
+
+        <footer>
+            <button id="next-btn" onclick="nextQuestion()">পরবর্তী</button>
+        </footer>
+    </div>
+
+    <div id="result-container" class="hidden">
+        <h2>ফলাফল</h2>
+        <p>মোট স্কোর: <span id="final-score"></span></p>
+        <p>সঠিক: <span id="correct-count"></span>, ভুল: <span id="wrong-count"></span></p>
+        <p>মোট সময়: <span id="total-time"></span> সেকেন্ড</p>
+        <button onclick="restartQuiz()">আবার খেলুন</button>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
